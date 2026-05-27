@@ -1,0 +1,6 @@
+{
+  "name": "Priceless Capture",
+  "description": "A beautiful minimalistic photo gallery with a clean white interface.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
